@@ -13,6 +13,7 @@ the taste of a madeleine brought back Proust's childhood.
 [![Python](https://img.shields.io/pypi/pyversions/madeleine-mcp)](https://pypi.org/project/madeleine-mcp/)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.fabianimv%2Fmadeleine-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.fabianimv/madeleine)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
+[![fabianimv/madeleine MCP server](https://glama.ai/mcp/servers/fabianimv/madeleine/badges/score.svg)](https://glama.ai/mcp/servers/fabianimv/madeleine)
 
 Local-first (SQLite) · MCP server + Python library · no telemetry
 
